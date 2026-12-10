@@ -69,16 +69,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Connected Services\ServiceReferenceSong\WebServicePoliMusicV4.ServiceReferenceSong.Song.datasource">
-      <DependentUpon>Reference.svcmap</DependentUpon>
-    </Content>
-    <None Include="Connected Services\ServiceReferenceSong\WebServiceSong.disco" />
-    <None Include="Connected Services\ServiceReferenceSong\configuration91.svcinfo" />
-    <None Include="Connected Services\ServiceReferenceSong\configuration.svcinfo" />
-    <None Include="Connected Services\ServiceReferenceSong\Reference.svcmap">
-      <Generator>WCF Proxy Generator</Generator>
-      <LastGenOutput>Reference.cs</LastGenOutput>
-    </None>
     <Content Include="Web.config" />
     <Content Include="WebServiceAlbum.asmx" />
     <Content Include="WebServiceArtist.asmx" />
@@ -86,15 +76,9 @@
     <Content Include="WebServicePlaylist.asmx" />
     <Content Include="WebServiceSong.asmx" />
     <Content Include="WebServiceUser.asmx" />
-    <None Include="Connected Services\ServiceReferenceSong\WebServiceSong.wsdl" />
     <Content Include="Properties\DataSources\System.Data.DataSet.datasource" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Connected Services\ServiceReferenceSong\Reference.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Reference.svcmap</DependentUpon>
-    </Compile>
     <Compile Include="Entities\Song.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="WebServiceAlbum.asmx.cs">
@@ -133,9 +117,6 @@
   </ItemGroup>
   <ItemGroup>
     <WCFMetadata Include="Connected Services\" />
-  </ItemGroup>
-  <ItemGroup>
-    <WCFMetadataStorage Include="Connected Services\ServiceReferenceSong\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
